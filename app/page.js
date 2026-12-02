@@ -269,7 +269,7 @@ export default function Home() {
         </a>
 
         <p className="text-gray-500 text-sm mt-12">
-          © {new Date().getFullYear()} Lamech Sigu. All Rights Reserved.
+          © 2026 Lamech Sigu. All Rights Reserved.
         </p>
       </footer>
 
