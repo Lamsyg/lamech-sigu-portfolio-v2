@@ -261,12 +261,46 @@ export default function Home() {
           Open to professional connections and technology opportunities.
         </p>
 
-        <a href="https://github.com/Lamsyg"
-          target="_blank"
-          rel="noreferrer"
-          className="inline-block mt-7 text-cyan-400 hover:underline">
-          GitHub Profile
-        </a>
+        <a
+  href="https://github.com/Lamsyg"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="inline-block mt-7 text-cyan-400 hover:underline"
+>
+  GitHub Profile
+</a>
+
+<div className="flex flex-wrap justify-center gap-6 mt-7">
+          
+          
+
+  <a
+    href="mailto:lamechsigu@gmail.com"
+    className="text-cyan-400 hover:text-white transition"
+  >
+    Email Me →
+  </a>
+
+  <a
+    href="https://www.linkedin.com/in/lamech-sigu-b71432216/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-cyan-400 hover:text-white transition"
+  >
+    LinkedIn Profile →
+  </a>
+
+  <a
+    href="https://github.com/Lamsyg"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-cyan-400 hover:text-white transition"
+  >
+    GitHub Profile →
+  </a>
+
+</div>
+
 
         <p className="text-gray-500 text-sm mt-12">
           © 2026 Lamech Sigu. All Rights Reserved.
